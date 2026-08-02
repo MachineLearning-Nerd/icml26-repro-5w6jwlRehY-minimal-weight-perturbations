@@ -1,0 +1,18 @@
+{
+  "retrieved_at_utc": "2026-08-02T02:32:17.999538+00:00",
+  "snapshot": "outputs/live/20260802T023041Z",
+  "openreview_id": "5w6jwlRehY",
+  "submission_number": 11846,
+  "title": "Theory of Minimal Weight Perturbations in Deep Networks and its Applications for Low-Rank Activated Backdoor Attacks",
+  "source_arxiv": "2601.16880",
+  "source_openreview": "https://openreview.net/forum?id=5w6jwlRehY",
+  "claim_precedence": "claims_anchored.json replaces claims.json for a matching OpenReview ID",
+  "claim_count": 6,
+  "max_points": 12,
+  "input_sha256": {
+    "live_claims.json": "8a2e2d9a91f10c32a4b3c7138f94740f8404a45c855d43dab173c5d3ab1adde7",
+    "claims_anchored.json": "7c0373fbbfb98b5acdc2c0ac122d9d81431bd6b42dda76fa36a91b49ec4b7825",
+    "claims.json": "6f0984c875e7bc9507a9d3cf738621d22db16bc4c244ed7ceab86d60ecd14e01",
+    "README.md": "027f66e6da758c4a0d75fff6c9298e5322dde64d21a97d33e4367e42c3a421c5"
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "text": "Theorem 3.1 derives a closed-form expression for the minimal-norm single-layer weight perturbation \u0394W*_N achieving a specified output change, using the backpropagated margin and pseudoinverse of the upstream activations (Theorem 3.1).",
+    "status": "unverified"
+  },
+  {
+    "text": "Theorem 4.1 establishes a margin-Lipschitz bound showing that any parameter perturbation causing a classification change must satisfy \u03b3(x;\u03b8) \u2264 2^((p-1)/p) L_\u03b8 ||\u0394\u03b8||_p (Theorem 4.1).",
+    "status": "unverified"
+  },
+  {
+    "text": "On CIFAR-10 with VGG16, attack success rate rises from 10.1% at full precision to 96.2% under rank-8 low-rank compression (Table 2).",
+    "status": "unverified"
+  },
+  {
+    "text": "On RoBERTa fine-tuned for SQuAD, attack success rate rises from 1.0% at full precision to 99.7% under rank-500 compression (Table 2).",
+    "status": "unverified"
+  },
+  {
+    "text": "Pruning-threshold experiments show the margin bound is violated at 11% sparsity while the actual class flip occurs at 17% sparsity, establishing a certifiable safety margin below 11% pruning (Table 3).",
+    "status": "unverified"
+  },
+  {
+    "text": "On synthetic 5-layer networks, theoretical minimal Frobenius-norm perturbations range from 0.105 to 0.421 and class flips occur only once the empirical perturbation exceeds this theoretical threshold (Table 1).",
+    "status": "unverified"
+  }
+]

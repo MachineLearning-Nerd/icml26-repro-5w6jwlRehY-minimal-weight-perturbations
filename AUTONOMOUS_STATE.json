@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "openreview_id": "5w6jwlRehY",
+  "phase": "claim_1_attempt_1_source_cpu_audit_complete",
+  "next_action": "launch_claim_1_direct_local_minimal_perturbation_reproduction",
+  "active_run_ids": [],
+  "completed_milestones": ["live_duplicate_gate", "live_contract_saved", "source_archive_and_pdf_pinned", "claim_1_protocol_scaffold"],
+  "failed_attempts": [],
+  "claim_attempt_counts": {"1": 1, "2": 0, "3": 0, "4": 0, "5": 0, "6": 0},
+  "last_checkpoint": "2026-08-02T02:30:41Z",
+  "last_known_git_commit": null,
+  "publication_allowed": false,
+  "compute_policy": "local CPU and local GPU only; no HF cpu-upgrade, Jobs, paid, or remote compute"
+}
