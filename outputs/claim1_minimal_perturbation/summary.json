@@ -1,0 +1,21 @@
+{
+  "protocol": "identity downstream, finite linear single-layer theorem instance; local CPU clean-room",
+  "seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "all_exact_residual_below_1e-10": true,
+  "all_independent_agreement_below_1e-10": true,
+  "all_wrong_formula_residual_above_1e-3": true,
+  "all_rank_deficient_targets_infeasible": true,
+  "environment": {
+    "python": "3.14.5 (main, May 10 2026, 18:26:20) [GCC 16.1.1 20260430]",
+    "numpy": "2.5.1",
+    "platform": "Linux-7.0.9-arch2-1-x86_64-with-glibc2.43"
+  },
+  "verdict": "toy",
+  "scope": "Finite exact linear special-case reproduction; not a proof of general locally invertible downstream theorem."
+}
