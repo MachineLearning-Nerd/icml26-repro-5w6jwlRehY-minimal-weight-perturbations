@@ -26,7 +26,7 @@
     "6": 0
   },
   "last_checkpoint": "2026-08-13T00:00:00Z",
-  "last_known_git_commit": "b3b9e7b158e1bb1cdf52c79961d7e593d53870c6",
+  "last_known_git_commit": "1681e2f",
   "publication_allowed": false,
   "compute_policy": "local CPU and local GPU only; no HF cpu-upgrade, Jobs, paid, or remote compute",
   "former_repository": "icml26-repro-5w6jwlRehY-minimal-weight-perturbations",
