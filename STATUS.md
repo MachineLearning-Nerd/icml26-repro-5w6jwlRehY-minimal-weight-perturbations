@@ -12,7 +12,7 @@ Target GitHub repository: https://github.com/MachineLearning-Nerd/icml26-minimal
 Canonical branch: main
 
 Current phase: claim_1_attempt_1_direct_local_toy_complete
-Publication status: normalized GitHub repository publication is in progress; no external logbook publication was attempted
+Publication status: normalized GitHub repository published and live-verified; no external logbook publication was attempted
 Compute policy: local CPU and local GPU only; no Hugging Face, Jobs, paid, or remote compute
 
 Source pins:
