@@ -1,14 +1,34 @@
+# Repository status
+
+Paper: Theory of Minimal Weight Perturbations in Deep Networks and its Applications for Low-Rank Activated Backdoor Attacks
+Authors: Bethan Evans and Jared Tanner
+Primary source: arXiv:2601.16880
 OpenReview ID: 5w6jwlRehY
-Submission number: 132
-Live claim count / maximum points: 6 / 12
-Selection timestamp: 2026-08-02T02:30:41Z
-Contract manifest SHA-256: 0f6fc78c2903661138fb981a33f49f5dcfdf4c7f313a3da75a04ac7cb294955e
-Source paper/version: arXiv:2601.16880 (pinned source archive and PDF)
-Official code/data/model pins: source archive audited; no author executable/data pin established during initialization
-Compute policy: local CPU and local GPU only; no HF cpu-upgrade, Jobs, paid, or remote compute
-GitHub repository: https://github.com/MachineLearning-Nerd/icml26-repro-5w6jwlRehY-minimal-weight-perturbations
+Submission number: 11846
+Collection label: ICML 2026
+
+Former GitHub repository: https://github.com/MachineLearning-Nerd/icml26-repro-5w6jwlRehY-minimal-weight-perturbations
+Target GitHub repository: https://github.com/MachineLearning-Nerd/icml26-minimal-weight-perturbations-deep-networks
+Canonical branch: main
+
 Current phase: claim_1_attempt_1_direct_local_toy_complete
-Per-claim state: C1 toy — finite identity-downstream minimal-Frobenius perturbation reproduction agrees with independent constrained least squares across five seeds; wrong-formula and rank-deficient controls fail. C2-C6 not started.
-Publication status: not published
-Evidence: outputs/claim1_minimal_perturbation/ (raw NPZs, config, command record, results, summary, SHA256SUMS)
-Limitations: finite linear identity-downstream special case only; it does not prove the general locally-invertible downstream theorem.
+Publication status: normalized GitHub repository publication is in progress; no external logbook publication was attempted
+Compute policy: local CPU and local GPU only; no Hugging Face, Jobs, paid, or remote compute
+
+Source pins:
+
+- arXiv source archive SHA-256: 7affdc5c4897e2478ddb5d7051eea8a64995a73e9bfc4e92b1d550d068677429
+- arXiv PDF SHA-256: 0caa92fd750a47965ec0a457f4beaf1455e5967808b1f41da384d38c29ea57d1
+- contract manifest SHA-256: 0f6fc78c2903661138fb981a33f49f5dcfdf4c7f313a3da75a04ac7cb294955e
+- source retrieval time: 2026-08-02T02:32:17.999538+00:00
+
+Claim status:
+
+- Claim 1 / Theorem 3.1: TOY_FINITE_AUDIT; five finite identity-downstream instances agree with an independent constrained solve below 1e-10, and both controls fail as expected
+- Claim 2 / Theorem 4.1: UNSTARTED
+- Claim 3 / CIFAR-10 VGG16: UNSTARTED
+- Claim 4 / RoBERTa SQuAD: UNSTARTED
+- Claim 5 / pruning threshold: UNSTARTED
+- Claim 6 / synthetic five-layer thresholds: UNSTARTED
+
+The target branch will contain the clean collection documentation and the preserved finite evidence. This repository is not a complete paper reproduction.

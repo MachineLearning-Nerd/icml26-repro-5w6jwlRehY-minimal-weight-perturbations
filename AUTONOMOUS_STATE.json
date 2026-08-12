@@ -1,15 +1,20 @@
 {
   "schema_version": 1,
+  "paper": "arXiv:2601.16880",
   "openreview_id": "5w6jwlRehY",
   "phase": "claim_1_attempt_1_direct_local_toy_complete",
-  "next_action": "independent_claim_1_toy_review_then_claim_2_direct_local_margin_lipschitz_reproduction",
+  "next_action": "select_next_repository_from_collection_tracker",
   "active_run_ids": [],
   "completed_milestones": [
     "live_duplicate_gate",
     "live_contract_saved",
     "source_archive_and_pdf_pinned",
     "claim_1_protocol_scaffold",
-    "claim_1_attempt_1_finite_minimal_perturbation_toy"
+    "claim_1_attempt_1_finite_minimal_perturbation_toy",
+    "claim_ledger_written",
+    "branch_audit_written",
+    "repository_renamed_and_history_normalized",
+    "remote_branch_cleanup_verified"
   ],
   "failed_attempts": [],
   "claim_attempt_counts": {
@@ -20,18 +25,20 @@
     "5": 0,
     "6": 0
   },
-  "last_checkpoint": "2026-08-02T04:30:00Z",
-  "last_known_git_commit": "916b5fd6a4e6df50aa7b870f79366f317feba75a",
+  "last_checkpoint": "2026-08-13T00:00:00Z",
+  "last_known_git_commit": "11611fb",
   "publication_allowed": false,
   "compute_policy": "local CPU and local GPU only; no HF cpu-upgrade, Jobs, paid, or remote compute",
-  "github_repository": "https://github.com/MachineLearning-Nerd/icml26-repro-5w6jwlRehY-minimal-weight-perturbations",
-  "claim_1_outcome": {
-    "verdict": "toy",
-    "scope": "five-seed finite linear identity-downstream special case; not a proof of the general locally invertible downstream theorem",
-    "evidence": "outputs/claim1_minimal_perturbation/summary.json",
-    "controls": [
-      "wrong formula residual > 1e-3",
-      "rank-deficient arbitrary target residual > 1e-3"
-    ]
+  "former_repository": "icml26-repro-5w6jwlRehY-minimal-weight-perturbations",
+  "target_repository": "icml26-minimal-weight-perturbations-deep-networks",
+  "canonical_branch": "main",
+  "historical_remote_branch_count": 0,
+  "claim_statuses": {
+    "1": "TOY_FINITE_AUDIT",
+    "2": "UNSTARTED",
+    "3": "UNSTARTED",
+    "4": "UNSTARTED",
+    "5": "UNSTARTED",
+    "6": "UNSTARTED"
   }
 }
