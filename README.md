@@ -22,6 +22,21 @@ This repository studies how much a network's weights must change to force a pres
 | Former repository name | icml26-repro-5w6jwlRehY-minimal-weight-perturbations |
 | Canonical branch | main |
 
+## Standardized audit dossier
+
+| Record | Purpose |
+| --- | --- |
+| [CLAIM_EVIDENCE.md](CLAIM_EVIDENCE.md) | Six claim contracts, producers, controls, evidence, verdicts, and boundaries |
+| [SOURCE_AUDIT.md](SOURCE_AUDIT.md) | Paper version, source archive, OpenReview record, and implementation provenance |
+| [BRANCH_AUDIT.md](BRANCH_AUDIT.md) | Final branch policy and historical branch-purpose record |
+| [ENVIRONMENT.md](ENVIRONMENT.md) | Claim 1 run command, environment, resource boundary, and artifact paths |
+| [REPORT.md](REPORT.md) | Scientific interpretation, partial-audit limits, and next work |
+| [CITATION.cff](CITATION.cff) | Machine-readable paper citation |
+| [AUTHOR_THANK_YOU.md](AUTHOR_THANK_YOU.md) | Thank-you note to the paper authors |
+| [claims.json](claims.json) | Machine-readable six-claim ledger |
+| [EVIDENCE_MANIFEST.json](EVIDENCE_MANIFEST.json) | Hash-pinned source and Claim 1 evidence |
+| [verify_final.py](verify_final.py) | Final-state verifier; it does not run experiments or the full test suite |
+
 The paper source did not identify an official executable repository or data/checkpoint pin in this workspace. The code here is an independent clean-room audit. The source archive contains the paper LaTeX and figures, not a claimed author implementation.
 
 ## What the paper is doing
@@ -102,6 +117,8 @@ The existing result was generated with Python 3.14.5 and NumPy 2.5.1 on local CP
 ## Branch policy
 
 The normalized public repository uses one stable branch: main. It had no remote experiment branches before cleanup. The current main history contains the initial source-pinned workspace, Claim 1 implementation, public checkpoint, and toy verdict checkpoint. The branch inventory and attribution decision are recorded in [branch-audit.md](branch-audit.md).
+
+The normalized history uses `MachineLearning-Nerd <MachineLearning-Nerd@users.noreply.github.com>` as both author and committer for every reachable commit. The older numeric noreply identity was rewritten with a recovery bundle preserved before publication.
 
 ## Citation
 

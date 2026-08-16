@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "repository": "MachineLearning-Nerd/icml26-minimal-weight-perturbations-deep-networks",
+  "source": {
+    "paper": "https://arxiv.org/abs/2601.16880",
+    "openreview": "https://openreview.net/forum?id=5w6jwlRehY",
+    "archive_sha256": "7affdc5c4897e2478ddb5d7051eea8a64995a73e9bfc4e92b1d550d068677429",
+    "pdf_sha256": "0caa92fd750a47965ec0a457f4beaf1455e5967808b1f41da384d38c29ea57d1"
+  },
+  "required_audit_files": [
+    "README.md",
+    "STATUS.md",
+    "AUTONOMOUS_STATE.json",
+    "branch-audit.md",
+    "CLAIM_EVIDENCE.md",
+    "SOURCE_AUDIT.md",
+    "BRANCH_AUDIT.md",
+    "ENVIRONMENT.md",
+    "REPORT.md",
+    "AUTHOR_THANK_YOU.md",
+    "CITATION.cff",
+    "claims.json",
+    "EVIDENCE_MANIFEST.json",
+    "verify_final.py"
+  ],
+  "claim_statuses": {
+    "C1": "TOY_FINITE_AUDIT",
+    "C2": "UNSTARTED",
+    "C3": "UNSTARTED",
+    "C4": "UNSTARTED",
+    "C5": "UNSTARTED",
+    "C6": "UNSTARTED"
+  },
+  "content_addressed_artifacts": [
+    {"path": "contract/live_claims.json", "sha256": "8a2e2d9a91f10c32a4b3c7138f94740f8404a45c855d43dab173c5d3ab1adde7"},
+    {"path": "contract/contract_manifest.json", "sha256": "0f6fc78c2903661138fb981a33f49f5dcfdf4c7f313a3da75a04ac7cb294955e"},
+    {"path": "evidence/source/arxiv_source.tar.gz", "sha256": "7affdc5c4897e2478ddb5d7051eea8a64995a73e9bfc4e92b1d550d068677429"},
+    {"path": "evidence/source/paper.pdf", "sha256": "0caa92fd750a47965ec0a457f4beaf1455e5967808b1f41da384d38c29ea57d1"},
+    {"path": "src/claim1_minimal_perturbation.py", "sha256": "ff3ad6535a089ee243f6f3ee3e50269dbbc0b8e6fa793adff579208037b1ba0a"},
+    {"path": "outputs/claim1_minimal_perturbation/config.json", "sha256": "b4acbea013f250e3e509dcc0fbc53d0383590db3f56257cc8ae36186def5622f"},
+    {"path": "outputs/claim1_minimal_perturbation/RUN.md", "sha256": "477b5cb25c35516dc5e7b059ac7a934dd3283ef54b4a1c645f8463e44a56f368"},
+    {"path": "outputs/claim1_minimal_perturbation/results.csv", "sha256": "038b56bf189da7600df9c9b8130645810b07068e3ddad2e6b21232668fc00199"},
+    {"path": "outputs/claim1_minimal_perturbation/summary.json", "sha256": "4315404e72bf80fb2896f17e65bccdf9c3b608fa84af09e4b57e7388f6648297"},
+    {"path": "outputs/claim1_minimal_perturbation/SHA256SUMS", "sha256": "db4f0d0ab774ec215ee5b07d291f7794ca1588cedadc383bdde68171bcccc1c1"}
+  ]
+}

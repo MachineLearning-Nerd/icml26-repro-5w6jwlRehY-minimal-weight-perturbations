@@ -6,4 +6,4 @@ Before normalization, this repository had one remote branch: main. There were no
 | --- | --- | --- | --- |
 | main | 11611fb245cca3f9dae6332eb554e1244b8118f2 | Canonical workspace, source-pinned six-claim contract, finite Claim 1 implementation, raw outputs, and toy verdict checkpoint. | Keep as canonical main |
 
-The normalized public surface still uses only main. Because no branch pointers were redundant, no experiment history was removed. The initial history used the local Dinesh identity; the final history rewrite sets both author and committer to MachineLearning-Nerd <37579156+MachineLearning-Nerd@users.noreply.github.com> for every reachable commit.
+The normalized public surface still uses only main. Because no branch pointers were redundant, no experiment history was removed. The initial history used the numeric MachineLearning-Nerd noreply identity; the final history rewrite sets both author and committer to MachineLearning-Nerd <MachineLearning-Nerd@users.noreply.github.com> for every reachable commit.

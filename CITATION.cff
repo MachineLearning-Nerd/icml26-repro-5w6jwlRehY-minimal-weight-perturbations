@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "Theory of Minimal Weight Perturbations in Deep Networks — ICML 2026 partial reproduction audit"
+message: "If you use this audit, please cite the paper and the repository."
+type: software
+authors:
+  - family-names: Evans
+    given-names: Bethan
+  - family-names: Tanner
+    given-names: Jared
+repository-code: "https://github.com/MachineLearning-Nerd/icml26-minimal-weight-perturbations-deep-networks"
+repository-artifact: "https://arxiv.org/abs/2601.16880"
+abstract: "Partial claim-by-claim reproduction audit for the minimal weight perturbation theory and compression-activated backdoor paper. Claim 1 is a finite toy audit; Claims 2–6 remain unstarted."
+keywords:
+  - neural networks
+  - weight perturbations
+  - robustness
+  - backdoor attacks
+  - reproducibility
+  - ICML 2026
+preferred-citation:
+  type: article
+  title: "Theory of Minimal Weight Perturbations in Deep Networks and its Applications for Low-Rank Activated Backdoor Attacks"
+  authors:
+    - family-names: Evans
+      given-names: Bethan
+    - family-names: Tanner
+      given-names: Jared
+  year: 2026
+  journal: "arXiv preprint arXiv:2601.16880"
+  doi: "10.48550/arXiv.2601.16880"

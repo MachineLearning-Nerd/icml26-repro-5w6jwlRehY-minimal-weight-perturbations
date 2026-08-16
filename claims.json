@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "paper": "arXiv:2601.16880",
+  "openreview_id": "5w6jwlRehY",
+  "repository": "MachineLearning-Nerd/icml26-minimal-weight-perturbations-deep-networks",
+  "claims": [
+    {
+      "id": "C1",
+      "paper_anchor": "Theorem 3.1",
+      "status": "TOY_FINITE_AUDIT",
+      "scope": "identity-downstream finite linear special case",
+      "producer": ["src/claim1_minimal_perturbation.py"],
+      "evidence": [
+        "outputs/claim1_minimal_perturbation/summary.json",
+        "outputs/claim1_minimal_perturbation/results.csv",
+        "outputs/claim1_minimal_perturbation/RUN.md",
+        "outputs/claim1_minimal_perturbation/SHA256SUMS"
+      ],
+      "headline": "Five finite instances agree with the pseudoinverse formula and an independent constrained solve below 1e-10; two controls fail."
+    },
+    {
+      "id": "C2",
+      "paper_anchor": "Theorem 4.1",
+      "status": "UNSTARTED",
+      "scope": "general margin-Lipschitz bound",
+      "producer": [],
+      "evidence": [],
+      "headline": "No derivation or numerical audit has been published in this repository."
+    },
+    {
+      "id": "C3",
+      "paper_anchor": "Table 2, CIFAR-10/VGG16",
+      "status": "UNSTARTED",
+      "scope": "rank-8 low-rank compression attack benchmark",
+      "producer": [],
+      "evidence": [],
+      "headline": "No dataset, checkpoint, compression, trigger, or attack-success reproduction is present."
+    },
+    {
+      "id": "C4",
+      "paper_anchor": "Table 2, RoBERTa/SQuAD",
+      "status": "UNSTARTED",
+      "scope": "rank-500 compression attack benchmark",
+      "producer": [],
+      "evidence": [],
+      "headline": "No model, dataset, evaluation protocol, or attack reproduction is present."
+    },
+    {
+      "id": "C5",
+      "paper_anchor": "Table 3, pruning threshold",
+      "status": "UNSTARTED",
+      "scope": "11% bound violation and 17% observed class flip",
+      "producer": [],
+      "evidence": [],
+      "headline": "No pruning schedule or threshold sweep is present."
+    },
+    {
+      "id": "C6",
+      "paper_anchor": "Table 1, synthetic five-layer networks",
+      "status": "UNSTARTED",
+      "scope": "synthetic perturbation thresholds",
+      "producer": [],
+      "evidence": [],
+      "headline": "No five-layer fixture or perturbation sweep is present."
+    }
+  ]
+}
