@@ -4,6 +4,10 @@ Independent reproduction workspace for [Theory of Minimal Weight Perturbations i
 
 > Status: partial audit. Claim 1 has a verified finite linear special-case audit labeled TOY; Claims 2–6 are unstarted. No claim is presented as fully reproduced.
 
+The publication boundary is explicit: `publication_allowed` is `false` because
+Claims 2–6 are unstarted and Claim 1 is only a finite toy special case. This
+repository claims no current score and no official author endorsement.
+
 This repository studies how much a network's weights must change to force a prescribed output change. The current evidence checks the paper's pseudoinverse formula on five finite matrix instances, compares it with an independent constrained least-squares solve, and exercises two failure controls. It does not establish the general locally-invertible downstream theorem or any of the paper's empirical backdoor and compression claims.
 
 ## Paper
@@ -34,6 +38,8 @@ This repository studies how much a network's weights must change to force a pres
 | [CITATION.cff](CITATION.cff) | Machine-readable paper citation |
 | [AUTHOR_THANK_YOU.md](AUTHOR_THANK_YOU.md) | Thank-you note to the paper authors |
 | [claims.json](claims.json) | Machine-readable six-claim ledger |
+| [reproduction_verdicts.json](reproduction_verdicts.json) | Machine-readable statuses, production paths, evidence, and scope boundaries |
+| [AUTONOMOUS_STATE.json](AUTONOMOUS_STATE.json) | Machine-readable phase, publication boundary, branch, and checkpoint state |
 | [EVIDENCE_MANIFEST.json](EVIDENCE_MANIFEST.json) | Hash-pinned source and Claim 1 evidence |
 | [verify_final.py](verify_final.py) | Final-state verifier; it does not run experiments or the full test suite |
 

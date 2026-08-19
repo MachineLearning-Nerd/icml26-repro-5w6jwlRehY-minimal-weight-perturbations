@@ -2,6 +2,10 @@
 
 ## Conclusion
 
+Machine-readable overall verdict: `PARTIAL_CLAIM_1_TOY_CLAIMS_2_TO_6_UNSTARTED`.
+`publication_allowed=false`, `score_claim=false`, and
+`official_author_endorsement=false`.
+
 This repository supports one narrow result: the paper's single-layer pseudoinverse formula behaves as expected on five finite identity-downstream linear instances, agrees with an independent constrained solve, and is rejected by two negative controls. That result is labeled `TOY_FINITE_AUDIT`.
 
 Claims 2–6 are not reproduced. The repository does not claim the general locally-invertible downstream theorem, the margin–Lipschitz theorem, CIFAR-10/VGG16 or RoBERTa/SQuAD attack rates, the pruning threshold, or the synthetic five-layer table.

@@ -1,6 +1,10 @@
 {
   "schema_version": 1,
   "repository": "MachineLearning-Nerd/icml26-minimal-weight-perturbations-deep-networks",
+  "overall_verdict": "PARTIAL_CLAIM_1_TOY_CLAIMS_2_TO_6_UNSTARTED",
+  "publication_allowed": false,
+  "score_claim": false,
+  "official_author_endorsement": false,
   "source": {
     "paper": "https://arxiv.org/abs/2601.16880",
     "openreview": "https://openreview.net/forum?id=5w6jwlRehY",
@@ -20,6 +24,7 @@
     "AUTHOR_THANK_YOU.md",
     "CITATION.cff",
     "claims.json",
+    "reproduction_verdicts.json",
     "EVIDENCE_MANIFEST.json",
     "verify_final.py"
   ],
@@ -41,6 +46,12 @@
     {"path": "outputs/claim1_minimal_perturbation/RUN.md", "sha256": "477b5cb25c35516dc5e7b059ac7a934dd3283ef54b4a1c645f8463e44a56f368"},
     {"path": "outputs/claim1_minimal_perturbation/results.csv", "sha256": "038b56bf189da7600df9c9b8130645810b07068e3ddad2e6b21232668fc00199"},
     {"path": "outputs/claim1_minimal_perturbation/summary.json", "sha256": "4315404e72bf80fb2896f17e65bccdf9c3b608fa84af09e4b57e7388f6648297"},
-    {"path": "outputs/claim1_minimal_perturbation/SHA256SUMS", "sha256": "db4f0d0ab774ec215ee5b07d291f7794ca1588cedadc383bdde68171bcccc1c1"}
+    {"path": "outputs/claim1_minimal_perturbation/SHA256SUMS", "sha256": "db4f0d0ab774ec215ee5b07d291f7794ca1588cedadc383bdde68171bcccc1c1"},
+    {"path": "README.md", "sha256": "5855a9076147eed6c91d2c13b794394d9324f9ca64501e15b258d3eba2b61581"},
+    {"path": "STATUS.md", "sha256": "1cfe8798accb160a667f892689120f734a0f47431ecd70656c40708a530fb9d1"},
+    {"path": "REPORT.md", "sha256": "bbeeb0ece227d7d401bd9bd63c1e7e1df55616b8337ff9fdbdcc52c2f9f98ca2"},
+    {"path": "claims.json", "sha256": "8d144c4f59d3ae04cc43295cca44c3e25880c250bd5c7f05ac4f59f1e1b7ea51"},
+    {"path": "reproduction_verdicts.json", "sha256": "4f411e85732f0ea2fda2e3b90e9fbbd911da550cef0c634bb09bd9afb014fa73"},
+    {"path": "AUTONOMOUS_STATE.json", "sha256": "416f6a50555da430e598c6b100a610737a3b2bf07e752dbf83fb1b411a065b6d"}
   ]
 }

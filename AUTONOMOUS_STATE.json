@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
+  "repository": "MachineLearning-Nerd/icml26-minimal-weight-perturbations-deep-networks",
   "paper": "arXiv:2601.16880",
   "openreview_id": "5w6jwlRehY",
-  "phase": "claim_1_attempt_1_direct_local_toy_complete",
+  "phase": "published_partial_audit",
   "next_action": "select_next_repository_from_collection_tracker",
   "active_run_ids": [],
   "completed_milestones": [
@@ -27,9 +28,19 @@
     "5": 0,
     "6": 0
   },
-  "last_checkpoint": "2026-08-17T00:00:00Z",
-  "last_known_git_commit": "eb0e7dafb4ed8b103d91fb3c2ea305a5734bf1b2",
+  "last_checkpoint": "2026-08-19T14:42:00+05:30",
+  "last_known_git_commit": "cb54b7174d9bcc83042037e9777b0c377af71bcc",
   "publication_allowed": false,
+  "overall_verdict": "PARTIAL_CLAIM_1_TOY_CLAIMS_2_TO_6_UNSTARTED",
+  "score_claim": false,
+  "official_author_endorsement": false,
+  "branch_count": 1,
+  "verification_checkpoint": {
+    "parent_commit": "cb54b7174d9bcc83042037e9777b0c377af71bcc",
+    "local_verifier": "FINAL_AUDIT=VERIFIED branches=1 commits=9",
+    "fresh_clone_verifier": "FINAL_AUDIT=VERIFIED branches=1 commits=9",
+    "fresh_clone_path": "post-publish fresh clone"
+  },
   "compute_policy": "local CPU and local GPU only; no HF cpu-upgrade, Jobs, paid, or remote compute",
   "former_repository": "icml26-repro-5w6jwlRehY-minimal-weight-perturbations",
   "target_repository": "icml26-minimal-weight-perturbations-deep-networks",
@@ -47,6 +58,7 @@
     "citation": "CITATION.cff",
     "author_thank_you": "AUTHOR_THANK_YOU.md",
     "claims": "claims.json",
+    "reproduction_verdicts": "reproduction_verdicts.json",
     "evidence_manifest": "EVIDENCE_MANIFEST.json",
     "verifier": "verify_final.py"
   },

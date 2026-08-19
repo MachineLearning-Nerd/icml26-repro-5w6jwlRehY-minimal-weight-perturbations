@@ -3,6 +3,10 @@
   "paper": "arXiv:2601.16880",
   "openreview_id": "5w6jwlRehY",
   "repository": "MachineLearning-Nerd/icml26-minimal-weight-perturbations-deep-networks",
+  "overall_verdict": "PARTIAL_CLAIM_1_TOY_CLAIMS_2_TO_6_UNSTARTED",
+  "publication_allowed": false,
+  "score_claim": false,
+  "official_author_endorsement": false,
   "claims": [
     {
       "id": "C1",

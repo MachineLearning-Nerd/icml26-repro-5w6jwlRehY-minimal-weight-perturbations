@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "repository": "MachineLearning-Nerd/icml26-minimal-weight-perturbations-deep-networks",
+  "paper": {
+    "title": "Theory of Minimal Weight Perturbations in Deep Networks and its Applications for Low-Rank Activated Backdoor Attacks",
+    "arxiv": "2601.16880",
+    "openreview": "5w6jwlRehY",
+    "authors": [
+      "Bethan Evans",
+      "Jared Tanner"
+    ]
+  },
+  "overall_verdict": "PARTIAL_CLAIM_1_TOY_CLAIMS_2_TO_6_UNSTARTED",
+  "publication_allowed": false,
+  "score_claim": false,
+  "official_author_endorsement": false,
+  "claims": [
+    {
+      "id": "C1",
+      "status": "TOY_FINITE_AUDIT",
+      "status_detail": "TOY_FINITE_IDENTITY_DOWNSTREAM_SPECIAL_CASE",
+      "production_path": "src/claim1_minimal_perturbation.py -> outputs/claim1_minimal_perturbation/summary.json and results.csv",
+      "scope": "Five finite identity-downstream, full-row-rank linear instances with feasible targets; not the general locally-invertible theorem.",
+      "evidence": [
+        "outputs/claim1_minimal_perturbation/summary.json",
+        "outputs/claim1_minimal_perturbation/results.csv",
+        "outputs/claim1_minimal_perturbation/RUN.md",
+        "outputs/claim1_minimal_perturbation/SHA256SUMS",
+        "tests/test_claim1_minimal_perturbation.py"
+      ]
+    },
+    {
+      "id": "C2",
+      "status": "UNSTARTED",
+      "status_detail": "UNSTARTED_GENERAL_MARGIN_LIPSCHITZ_AUDIT",
+      "production_path": "not yet implemented; planned symbolic derivation plus controlled-network norm audit",
+      "scope": "Theorem 4.1 is not reproduced or numerically audited in this checkpoint.",
+      "evidence": []
+    },
+    {
+      "id": "C3",
+      "status": "UNSTARTED",
+      "status_detail": "UNSTARTED_CIFAR10_VGG16_BENCHMARK",
+      "production_path": "not yet implemented; requires pinned VGG16/data/compression/trigger protocol",
+      "scope": "No CIFAR-10/VGG16 attack-success result or substitute benchmark is claimed.",
+      "evidence": []
+    },
+    {
+      "id": "C4",
+      "status": "UNSTARTED",
+      "status_detail": "UNSTARTED_ROBERTA_SQUAD_BENCHMARK",
+      "production_path": "not yet implemented; requires pinned fine-tuned model, SQuAD protocol, and rank-500 transformation",
+      "scope": "No RoBERTa/SQuAD attack-success result is claimed.",
+      "evidence": []
+    },
+    {
+      "id": "C5",
+      "status": "UNSTARTED",
+      "status_detail": "UNSTARTED_PRUNING_THRESHOLD_SWEEP",
+      "production_path": "not yet implemented; requires the paper's pruning operator, margin/Lipschitz calculation, and threshold sweep",
+      "scope": "The 11%/17% sparsity comparison and safety-margin claim remain untested.",
+      "evidence": []
+    },
+    {
+      "id": "C6",
+      "status": "UNSTARTED",
+      "status_detail": "UNSTARTED_SYNTHETIC_FIVE_LAYER_SWEEP",
+      "production_path": "not yet implemented; requires recovered five-layer fixtures and perturbation-threshold comparison",
+      "scope": "No Table 1 synthetic-network threshold result is claimed; Claim 1's toy is not a substitute.",
+      "evidence": []
+    }
+  ]
+}
